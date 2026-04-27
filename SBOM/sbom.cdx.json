@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Sub-Exporter-Progressive"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Sub-Exporter-Progressive",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Sub-Exporter-Progressive"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.001013-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e049f5b53aad84518bb522d99cfdb5f6c10dfe157f840f24b121c0e9504af4bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3dfe1b801a101a924fce0ea7063b67a5446753f29262483784bed432e09b5a87"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Sub-Exporter-Progressive@0.001013-1",
+      "type": "library",
+      "version": "0.001013-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d535b7954d64da1ac1305b1fadf98202769e3599376854b2ced90c382beac056"
+        }
+      ],
+      "name": "Sub-Exporter-Progressive-0.001013.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Sub/Sub-Exporter-Progressive-0.001013.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Sub-Exporter-Progressive-0.001013.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Sub-Exporter-Progressive"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Sub-Exporter-Progressive",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Sub-Exporter-Progressive"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.001013-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e049f5b53aad84518bb522d99cfdb5f6c10dfe157f840f24b121c0e9504af4bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3dfe1b801a101a924fce0ea7063b67a5446753f29262483784bed432e09b5a87"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Sub-Exporter-Progressive@0.001013-1",
+      "type": "library",
+      "version": "0.001013-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

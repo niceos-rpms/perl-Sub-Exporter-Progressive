@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-sub-exporter-progressive:perl-sub-exporter-progressive:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Sub::Exporter)"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Exporter) >= 5.58",
+      "perl(Sub::Exporter)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Sub-Exporter-Progressive@0.001013-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3dfe1b801a101a924fce0ea7063b67a5446753f29262483784bed432e09b5a87",
+  "metadata_format": 2,
+  "package_dir": "perl-Sub-Exporter-Progressive",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Sub-Exporter-Progressive.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Sub-Exporter-Progressive-0.001013.tar.gz",
+        "gost12": "536b7e3e6517d30e87536d25e58b90a3b60c8279745849a90976500e3967342c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Sub-Exporter-Progressive-0.001013.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Sub/Sub-Exporter-Progressive-0.001013.tar.gz",
+        "sha256": "d535b7954d64da1ac1305b1fadf98202769e3599376854b2ced90c382beac056",
+        "size": 13468,
+        "token": "https://cpan.metacpan.org/modules/by-module/Sub/Sub-Exporter-Progressive-0.001013.tar.gz",
+        "wanted": "Sub-Exporter-Progressive-0.001013.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.001013-1",
+    "gost12": "02220095040a1df86a67129dc22f934ee4ea7ed33ad7580d96a492e520743622",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Sub-Exporter-Progressive",
+    "preprocessed_sha256": "5917068b72558ff098ee2b63daf99a158fdc80077a2cd4d698c5377c943ea8c3",
+    "release": "1",
+    "sha256": "e049f5b53aad84518bb522d99cfdb5f6c10dfe157f840f24b121c0e9504af4bc",
+    "summary": "Only use Sub::Exporter if you need it",
+    "url": "https://metacpan.org/release/Sub-Exporter-Progressive",
+    "version": "0.001013"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
